@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WeScaleUp® Hydraulic Parts
  * Description:       Registreert het post type "Hydraulic Parts" met de taxonomie "Merken" en de bijbehorende ACF-velden (merk, artikelnummers, equivalent, omschrijving, aantal). Werkt samen met ACF Pro op elke site.
- * Version:           1.2.0
+ * Version:           1.2.1
  * Author:            WeScaleUp®
  * Author URI:        https://wescaleup.nl
  * Requires PHP:      7.4
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WSU_HP_VERSION', '1.2.0' );
+define( 'WSU_HP_VERSION', '1.2.1' );
 define( 'WSU_HP_POST_TYPE', 'hydraulic_parts' );
 define( 'WSU_HP_TAXONOMY', 'merken' );
 define( 'WSU_HP_FILE', __FILE__ );
@@ -46,7 +46,7 @@ function wsu_hp_register_post_type() {
 		'search_items'       => 'Search Parts',
 		'not_found'          => 'Geen onderdelen gevonden',
 		'not_found_in_trash' => 'Geen onderdelen in de prullenbak',
-		'all_items'          => 'All Parts',
+		'all_items'          => 'Hydraulic Parts',
 	);
 
 	register_post_type(
