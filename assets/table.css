@@ -1,0 +1,24 @@
+/* Bewust minimaal: kleuren en lettertypen erven van het thema. Overschrijf via Elementor/Custom CSS. */
+.wsu-hp-table-form { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 20px; }
+.wsu-hp-table-search { flex: 1 1 280px; min-width: 0; }
+.wsu-hp-table-brand { flex: 0 1 220px; }
+.wsu-hp-pdf { margin-left: auto; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.wsu-hp-table-scroll { overflow-x: auto; }
+.wsu-hp-table { width: 100%; border-collapse: collapse; }
+.wsu-hp-table th, .wsu-hp-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(0, 0, 0, .12); }
+.wsu-hp-table th { font-weight: 600; white-space: nowrap; }
+.wsu-hp-table td a { text-decoration: none; font-weight: 600; }
+.wsu-hp-table-none td { text-align: center; padding: 30px 12px; opacity: .7; }
+.wsu-hp-table-wrap.is-loading .wsu-hp-table { opacity: .5; transition: opacity .15s; }
+.wsu-hp-pager { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 16px 0 0; }
+.wsu-hp-pager-info { margin-right: auto; font-size: .9em; opacity: .7; }
+.wsu-hp-pager a { text-decoration: none; font-weight: 600; }
+@media (max-width: 767px) {
+	.wsu-hp-pdf { margin-left: 0; }
+	.wsu-hp-table thead { display: none; }
+	.wsu-hp-table, .wsu-hp-table tbody, .wsu-hp-table tr, .wsu-hp-table td { display: block; width: 100%; }
+	.wsu-hp-table tr { padding: 10px 0; border-bottom: 1px solid rgba(0, 0, 0, .12); }
+	.wsu-hp-table td { border: 0; padding: 3px 0; }
+	.wsu-hp-table td:empty { display: none; }
+	.wsu-hp-table td::before { content: attr(data-label) ": "; font-weight: 400; opacity: .6; }
+}
