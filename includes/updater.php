@@ -180,3 +180,11 @@ function wsu_hp_updater_clear( $upgrader, $options ) {
 	}
 }
 add_action( 'upgrader_process_complete', 'wsu_hp_updater_clear', 10, 2 );
+
+/**
+ * "Opnieuw controleren" (Dashboard > Updates) wist ook onze cache van de laatste release.
+ */
+function wsu_hp_updater_clear_on_force_check() {
+	delete_transient( 'wsu_hp_remote_release' );
+}
+add_action( 'delete_site_transient_update_plugins', 'wsu_hp_updater_clear_on_force_check' );
